@@ -1,0 +1,309 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>FakeHeartRate15 - Download Center</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101014;
+    color: white;
+}
+
+header {
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background: #17171d;
+    border-bottom: 1px solid #333;
+    padding: 18px 7%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo {
+    font-size: 21px;
+    font-weight: bold;
+    color: #ff5555;
+}
+
+nav {
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #ccc;
+    text-decoration: none;
+    transition: 0.2s;
+}
+
+nav a:hover {
+    color: #ff5555;
+}
+
+.hero {
+    text-align: center;
+    padding: 110px 20px 90px;
+    background: radial-gradient(circle, #402020, #101014 70%);
+}
+
+.heart {
+    font-size: 75px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    color: #bbb;
+    margin-bottom: 30px;
+}
+
+.button {
+    display: inline-block;
+    padding: 16px 30px;
+    background: #e94343;
+    color: white;
+    text-decoration: none;
+    border-radius: 9px;
+    font-weight: bold;
+    transition: 0.2s;
+}
+
+.button:hover {
+    background: #ff6060;
+    transform: translateY(-3px);
+}
+
+.version {
+    margin-top: 20px;
+    color: #aaa;
+    font-size: 14px;
+}
+
+section {
+    padding: 65px 8%;
+    text-align: center;
+}
+
+section h2 {
+    font-size: 29px;
+    margin-bottom: 30px;
+}
+
+.cards {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+}
+
+.card {
+    background: #1c1c24;
+    border: 1px solid #333;
+    border-radius: 12px;
+    padding: 25px;
+    text-align: left;
+}
+
+.card h3 {
+    color: #ff6262;
+    margin-bottom: 12px;
+}
+
+.card p {
+    color: #bbb;
+    line-height: 1.6;
+}
+
+.download-box {
+    max-width: 600px;
+    margin: auto;
+    background: #1c1c24;
+    border: 1px solid #444;
+    padding: 35px;
+    border-radius: 15px;
+}
+
+.download-box p {
+    color: #bbb;
+    margin: 12px 0 25px;
+}
+
+.history {
+    max-width: 600px;
+    margin: auto;
+    text-align: left;
+}
+
+.history div {
+    padding: 15px;
+    border-left: 3px solid #ed5050;
+    background: #1c1c24;
+    margin-bottom: 12px;
+    border-radius: 5px;
+}
+
+footer {
+    text-align: center;
+    padding: 30px;
+    background: #17171d;
+    color: #888;
+}
+
+footer a {
+    color: #ff6666;
+    text-decoration: none;
+}
+
+@media(max-width: 650px) {
+    header {
+        flex-direction: column;
+        gap: 16px;
+    }
+
+    nav {
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+
+    .hero h1 {
+        font-size: 32px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">❤️ FakeHeartRate15</div>
+
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#download">Download</a>
+        <a href="#features">Features</a>
+        <a href="#history">Changelog</a>
+        <a href="#about">About</a>
+    </nav>
+</header>
+
+<div class="hero" id="home">
+    <div class="heart">❤️</div>
+    <h1>FakeHeartRate15</h1>
+    <p>Your Heart Rate Simulation Experience.</p>
+
+    <a class="button"
+       href="https://github.com/nhatthiengioitinhoc/FakeHeartRatev15.0/releases">
+       ⬇ Download Now
+    </a>
+
+    <div class="version">Current version: 15.6</div>
+</div>
+
+<section id="download">
+    <h2>📦 Download Center</h2>
+
+    <div class="download-box">
+        <h3>FakeHeartRate15 for Windows</h3>
+        <p>
+            Get the latest available release from the official
+            GitHub repository.
+        </p>
+
+        <a class="button"
+           href="https://github.com/nhatthiengioitinhoc/FakeHeartRatev15.0/releases">
+           Download for Windows
+        </a>
+    </div>
+</section>
+
+<section id="features">
+    <h2>✨ Features</h2>
+
+    <div class="cards">
+        <div class="card">
+            <h3>❤️ Heart Simulation</h3>
+            <p>Simulate different heart rate values.</p>
+        </div>
+
+        <div class="card">
+            <h3>⚙ Custom BPM</h3>
+            <p>Customize your simulated BPM.</p>
+        </div>
+
+        <div class="card">
+            <h3>🌐 Multiple Languages</h3>
+            <p>Switch between supported languages.</p>
+        </div>
+
+        <div class="card">
+            <h3>🖥 Silent Startup</h3>
+            <p>Launch without displaying a CMD window.</p>
+        </div>
+    </div>
+</section>
+
+<section id="history">
+    <h2>📜 Version History</h2>
+
+    <div class="history">
+        <div>
+            <h3>Version 15.6</h3>
+            <p>Added silent startup.</p>
+        </div>
+
+        <div>
+            <h3>Version 15.5</h3>
+            <p>See the GitHub release notes for details.</p>
+        </div>
+
+        <div>
+            <h3>Version 15.0</h3>
+            <p>FakeHeartRate15 development milestone.</p>
+        </div>
+    </div>
+
+    <br>
+
+    <a class="button"
+       href="https://github.com/nhatthiengioitinhoc/FakeHeartRatev15.0/releases">
+       View All Releases
+    </a>
+</section>
+
+<section id="about">
+    <h2>💻 About This Project</h2>
+    <p style="color:#bbb; line-height:1.8;">
+        FakeHeartRate15 is an independent software project.
+        Built with Python and developed with passion. ❤️
+        <br><br>
+        Stay curious. Keep coding. Never stop creating!
+    </p>
+</section>
+
+<footer>
+    <p>❤️ FakeHeartRate15 | Independent Development</p>
+    <br>
+    <a href="https://github.com/nhatthiengioitinhoc/FakeHeartRatev15.0">
+        GitHub Repository
+    </a>
+</footer>
+
+</body>
+</html>
